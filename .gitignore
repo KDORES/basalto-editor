@@ -1,0 +1,15 @@
+# Lista de permissão. Mídia, configurações locais e resultados ficam de fora.
+*
+!/.gitignore
+!/AGENTS.md
+!/GEMINI.md
+!/CLAUDE.md
+!/README.md
+!/LICENSE
+!/Iniciar.cmd
+!/basalto.py
+!/instalar.py
+!/paisagem.mp4
+!/demo.mp4
+!/previa.jpg
+!/teste.py
