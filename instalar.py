@@ -33,7 +33,11 @@ def main():
         folder.mkdir(parents=True,exist_ok=True)
         target=folder/'SKILL.md'
         if not target.exists():
-            target.write_text('---\nname: basalto-editor\ndescription: Edita vídeos locais com o Basalto Editor, faz cortes, legendas, revisão ou a demonstração.\n---\n\nLeia AGENTS.md na raiz deste projeto. Use o Python de .venv e siga o fluxo de edição e revisão ali definido.\n',encoding='utf-8')
+            source=ROOT/'skills/basalto-editor/SKILL.md'
+            if source.is_file():
+                target.write_text(source.read_text(encoding='utf-8'),encoding='utf-8')
+            else:
+                target.write_text('---\nname: basalto-editor\ndescription: Edita vídeos locais com o Basalto Editor, faz cortes, legendas, revisão ou a demonstração.\n---\n\nLeia AGENTS.md na raiz deste projeto. Use o Python de .venv e siga o fluxo de edição e revisão ali definido.\n',encoding='utf-8')
     prompt='Leia AGENTS.md e rode a demonstração do Basalto Editor. Mostre o MP4, a prancha e o resultado da triagem.'
     (ROOT/'INICIO-LOCAL.txt').write_text(engine+'\n\n'+prompt+'\n',encoding='utf-8')
     print('Abra esta pasta no assistente escolhido:',engine,'\n',ROOT,'\n',prompt,flush=True)
