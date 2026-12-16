@@ -8,6 +8,7 @@
 !/README.pt-BR.md
 !/LICENSE
 !/Iniciar.cmd
+!/iniciar.sh
 !/basalto.py
 !/instalar.py
 !/paisagem.mp4
@@ -18,3 +19,6 @@
 !/skills/
 !/skills/basalto-editor/
 !/skills/basalto-editor/SKILL.md
+!/.github/
+!/.github/workflows/
+!/.github/workflows/ci.yml
